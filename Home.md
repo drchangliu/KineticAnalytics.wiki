@@ -1,5 +1,8 @@
-# Welcome to Team Kinect's wiki!#
-![jVpaomXwHzau.878x0.Z-Z96KYq.jpg](https://bitbucket.org/repo/po6gA6/images/1111738710-jVpaomXwHzau.878x0.Z-Z96KYq.jpg)
+# Welcome to Team Kinect's wiki! #
+
+## Monetization ##
+
+https://docs.google.com/presentation/d/1PhMZa7uaQJShX1ZXrurC_DULiixlffe_6wDHVkH0m1I/edit#slide=id.g8dddc91e3_0126
 ## About our Team ##
 Team Kinect is a three man team comprised of Gary Grant, Sergio Gonzalez, and Trevor Bennett. The Kinect application we work with serves the ultimate goal of allowing users to record patients as they play a kinect game, in order to calculate an accurate lower bound on energy expended. This is already a process that has been put into practice using motion capture devices, however the Kinect has the advantage of costing around under $200 and requires little setup work on the part of the, whereas motion capture devices cost tens of thousands of dollars at the low end, and requires far more effort on the part of the patient.
 
